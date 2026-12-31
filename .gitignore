@@ -1,0 +1,12 @@
+# 확인용 그림과 시연 초안은 올리지 않는다
+.DS_Store
+__pycache__/
+/*.png
+/*.jpg
+/dashboard-demo/
+/fields-demo/
+/filter-demo/
+/filter-demo-new/
+/slide5-check/
+/slide9-examples/
+.claude/settings.local.json
